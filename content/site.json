@@ -1,5 +1,7 @@
 {
-  "url": "https://brillianttigercorp.com",
+  "url": "https://brillianttiger.io",
+  "gaId": "G-PKM6YMSG66",
+  "gaHosts": ["brillianttiger.io", "www.brillianttiger.io"],
   "defaultLang": "en",
   "langs": ["en", "ko"],
   "company": {
