@@ -143,6 +143,7 @@ ${site.langs.filter((l) => l !== lang).map((l) => html`<meta property="og:locale
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <script>${raw(THEME_INIT)}</script>
+<script src="/assets/analytics.js" data-id="${site.gaId}" data-hosts="${site.gaHosts.join(' ')}" defer></script>
 <link rel="preload" href="/assets/fonts/pretendard/woff2-dynamic-subset/PretendardVariable.subset.91.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/pretendard/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="/assets/styles.css?v=${c.version}">

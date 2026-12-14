@@ -1,6 +1,6 @@
 # Brilliant Tiger website
 
-Source of **brillianttigercorp.com**, the company site of Brilliant Tiger (빛나는 범). Static, bilingual (English default, Korean at `/ko/`), zero npm dependencies.
+Source of **brillianttiger.io**, the company site of Brilliant Tiger (빛나는 범). Static, bilingual (English default, Korean at `/ko/`), zero npm dependencies.
 
 빛나는 범(Brilliant Tiger) 회사 소개 사이트의 소스입니다. 영어가 기본(`/`), 한국어는 `/ko/`이고, 의존성 없는 순수 Node 빌드입니다.
 
@@ -41,8 +41,8 @@ Node 20 이상이면 됩니다. `node_modules`는 없습니다.
 
 이 레포는 public이고 Pages 소스는 **GitHub Actions**입니다. `main`에 push하면 `.github/workflows/pages.yml`이 stats 갱신 → `npm test` → 배포합니다. 기본 주소는 `https://brillianttiger.github.io/`입니다.
 
-커스텀 도메인 `brillianttigercorp.com`을 쓰려면:
-   - Settings → Pages → Custom domain에 입력 (또는 `gh api -X PUT repos/BrilliantTiger/brillianttiger.github.io/pages -f cname=brillianttigercorp.com`).
+커스텀 도메인 `brillianttiger.io`를 쓰려면:
+   - Settings → Pages → Custom domain에 입력 (또는 `gh api -X PUT repos/BrilliantTiger/brillianttiger.github.io/pages -f cname=brillianttiger.io`).
    - DNS(현재 DigitalOcean)에 apex `A` 185.199.108.153 / .109.153 / .110.153 / .111.153, `AAAA` 2606:50c0:8000::153 ~ 8003::153, 그리고 `www`는 `CNAME brillianttiger.github.io`. 기존 apex `A`/`AAAA`(DigitalOcean 서버)는 바꾸게 되니 그 주소에서 다른 서비스가 도는지 먼저 확인하세요.
    - **`MX`와 `TXT` 레코드(Google Workspace 메일)는 건드리지 않습니다.**
    - 인증서가 발급되면 "Enforce HTTPS" 체크.
